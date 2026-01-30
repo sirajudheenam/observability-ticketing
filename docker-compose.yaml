@@ -1,0 +1,46 @@
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+  catalog:
+    image: ${DOCKER_USER}/catalog-service:${TAG}
+    build: ../appv1/catalog-service
+    ports:
+      - "8081:8080"
+    depends_on:
+      - rabbitmq
+    environment:
+      - OTEL_EXPORTER_OTLP_ENDPOINT=http://otel-collector:4317
+  basket:
+    image: ${DOCKER_USER}/basket-service:${TAG}
+    build: ../appv1/basket-service
+    ports:
+      - "8082:8080"
+    depends_on:
+      - rabbitmq
+    environment:
+      - OTEL_EXPORTER_OTLP_ENDPOINT=http://otel-collector:4317
+  notification:
+    image: ${DOCKER_USER}/notification-service:${TAG}
+    build: ../appv1/notification-service
+    depends_on:
+      - rabbitmq
+  prometheus:
+    image: prom/prometheus
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    ports:
+      - "9090:9090"
+  grafana:
+    image: grafana/grafana
+    ports:
+      - "3000:3000"
+  otel-collector:
+    image: otel/opentelemetry-collector
+    command: ["--config=/etc/otel/config.yaml"]
+    volumes:
+      - ./otel-collector-config.yaml:/etc/otel/config.yaml
+    ports:
+      - "4317:4317"

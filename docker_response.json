@@ -1,0 +1,97 @@
+{
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "creator": 65786,
+            "id": 1062106807,
+            "images": [
+                {
+                    "architecture": "arm64",
+                    "features": "",
+                    "variant": null,
+                    "digest": "sha256:cc45de6a2c479ecc3a23a116135b65c6a17bf100348e2d7e85a4e9f28c7579b8",
+                    "os": "linux",
+                    "os_features": "",
+                    "os_version": null,
+                    "size": 185090134,
+                    "status": "active",
+                    "last_pulled": "2026-01-30T13:38:50.235389101Z",
+                    "last_pushed": "2026-01-30T13:36:24.934774595Z"
+                },
+                {
+                    "architecture": "unknown",
+                    "features": "",
+                    "variant": null,
+                    "digest": "sha256:87be821c414eeda2e296fd69db26d5cd609488c0bc99d5427e3c81aa06cb6cc3",
+                    "os": "unknown",
+                    "os_features": "",
+                    "os_version": null,
+                    "size": 1269,
+                    "status": "active",
+                    "last_pulled": "2026-01-30T13:36:26.121661223Z",
+                    "last_pushed": "2026-01-30T13:36:24.953878175Z"
+                }
+            ],
+            "last_updated": "2026-01-30T13:36:25.97143Z",
+            "last_updater": 65786,
+            "last_updater_username": "sirajudheenam",
+            "name": "1.0.1",
+            "repository": 29910550,
+            "full_size": 185090134,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "2026-01-30T13:38:50.235389101Z",
+            "tag_last_pushed": "2026-01-30T13:36:25.97143Z",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:6a33e55b1c9836ec03373b3dd3fac9ff83ca7bf4402e8f597700c95b2f00d4f6"
+        },
+        {
+            "creator": 65786,
+            "id": 1060545878,
+            "images": [
+                {
+                    "architecture": "arm64",
+                    "features": "",
+                    "variant": null,
+                    "digest": "sha256:b65d40236265c694b02560c6d09588a1986a5c392bb70ce679658e660c6b84a4",
+                    "os": "linux",
+                    "os_features": "",
+                    "os_version": null,
+                    "size": 185093837,
+                    "status": "active",
+                    "last_pulled": "2026-01-30T13:29:07.672849521Z",
+                    "last_pushed": "2026-01-30T13:21:26.066742698Z"
+                },
+                {
+                    "architecture": "unknown",
+                    "features": "",
+                    "variant": null,
+                    "digest": "sha256:1c8e4ee77358b50948c8cd0f9beaefff16f13efce65fbbca794300ccae84b4b2",
+                    "os": "unknown",
+                    "os_features": "",
+                    "os_version": null,
+                    "size": 1269,
+                    "status": "active",
+                    "last_pulled": "2026-01-30T13:21:27.965544946Z",
+                    "last_pushed": "2026-01-30T13:21:26.105772745Z"
+                }
+            ],
+            "last_updated": "2026-01-30T13:21:27.398267Z",
+            "last_updater": 65786,
+            "last_updater_username": "sirajudheenam",
+            "name": "1.0.0",
+            "repository": 29910550,
+            "full_size": 185093837,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "2026-01-30T13:37:47.923807549Z",
+            "tag_last_pushed": "2026-01-30T13:21:27.398267Z",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:5d21f55cd6e08f7177b880e395a5676169ab20628fdb08dcf3f76c235199f6d7"
+        }
+    ]
+}

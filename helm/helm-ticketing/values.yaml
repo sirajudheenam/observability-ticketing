@@ -1,0 +1,24 @@
+namespace: ticketing
+
+imagePullPolicy: Always
+
+basket:
+  image: sirajudheenam/basket-service:1.0.2
+  
+catalog:
+  image: sirajudheenam/catalog-service:1.0.2
+
+notification:
+  image: sirajudheenam/notification-service:1.0.2
+
+rabbitmq:
+  image: rabbitmq:3-management
+
+prometheus:
+  image: prom/prometheus
+
+grafana:
+  image: grafana/grafana
+
+otel:
+  image: otel/opentelemetry-collector

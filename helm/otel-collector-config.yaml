@@ -1,0 +1,29 @@
+receivers:
+  otlp:
+    protocols:
+      grpc:
+      http:
+
+exporters:
+  debug:
+
+  otlp_grpc:
+    endpoint: jaeger:4317
+    tls:
+      insecure: true
+
+  prometheus:
+    endpoint: "0.0.0.0:8889"
+
+service:
+  pipelines:
+
+    metrics:
+      receivers: [otlp]
+      exporters: [prometheus, debug]
+      
+    traces:
+      receivers: [otlp]
+      exporters: [otlp_grpc, debug]
+
+

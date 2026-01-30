@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: otel
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: otel
+  template:
+    metadata:
+      labels:
+        app: otel
+    spec:
+      containers:
+      - name: otel
+        image: {{ .Values.otel.image }}
+        args:
+          - "--config=/conf/otel.yaml"
+        volumeMounts:
+          - name: otel-config
+            mountPath: /conf
+      volumes:
+        - name: otel-config
+          configMap:
+            name: otel-config
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: otel
+spec:
+  selector:
+    app: otel
+  ports:
+  - port: 4317
